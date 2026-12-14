@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery | Najwa</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .gallery-section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .gallery-section h1 {
+            font-size: 40px;
+            color: darkslategrey;
+            margin-bottom: 15px;
+        }
+
+        .gallery-section p {
+            color: grey;
+            margin-bottom: 40px;
+            font-family: Arial, sans-serif;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .gallery-container img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border: 7px solid white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px silver;
+            transition: 0.3s;
+        }
+
+        .gallery-container img:hover {
+            transform: scale(1.04);
+        }
+
+        @media (max-width: 700px) {
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Najwa's Website</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+</header>
+
+<section class="gallery-section">
+
+    <h1>My Gallery</h1>
+
+    <p>A Collection of My Favourite Pictures</p>
+
+    <div class="gallery-container">
+
+        <img src="images/Najwa Adrina 2.jpeg" alt="My Picture 2">
+
+        <img src="images/Najwa Adrina 3.jpeg" alt="My Picture 3">
+
+        <img src="images/Najwa Adrina 4.jpeg" alt="My Picture 4">
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Najwa's Personal Website</p>
+</footer>
+
+</body>
+</html>
